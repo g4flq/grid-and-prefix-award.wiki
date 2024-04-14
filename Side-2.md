@@ -1,1 +1,0 @@
-My side 2 text goes here
