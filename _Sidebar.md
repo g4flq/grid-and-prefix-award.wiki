@@ -1,5 +1,6 @@
-My bar 1
+_**Contents**_
+
 My bar 2
 My bar 3
 
-[Home](Home.md)
+[Home](../Home)
