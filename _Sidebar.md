@@ -1,4 +1,4 @@
-_**Contents**_
+# _**Contents**_
 
 My bar 2
 My bar 3
